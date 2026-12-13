@@ -2,15 +2,29 @@
 <html lang="en">
 
 <head>
+
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Index - SnapFolio Bootstrap Template</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
+  
+  <title>Kushal Mukherjee | Senior Web Developer</title>
+  <meta name="description" content="Senior Web Developer specialising in custom WordPress, WooCommerce, CMS and business-focused web development.">
+
+  <!-- Social Sharing Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kushal Mukherjee Portfolio">
+  <meta property="og:title" content="Kushal Mukherjee | Senior Web Developer">
+  <meta property="og:description" content="Senior Web Developer specialising in custom WordPress, WooCommerce, CMS and business-focused web development.">
+  <meta property="og:url" content="https://mrkushal-web.github.io/portfolio/">
+  <meta property="og:image" content="https://mrkushal-web.github.io/portfolio/assets/img/social-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kushal Mukherjee - Professional Web Developer Portfolio">
+  <meta property="og:locale" content="en_IN">
+
 
   <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="assets/img/favicon.png" rel="icon" type="image/png">
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
@@ -19,179 +33,151 @@
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
 
-  <!-- =======================================================
-  * Template Name: SnapFolio
-  * Template URL: https://bootstrapmade.com/snapfolio-bootstrap-portfolio-template/
-  * Updated: Nov 20 2026 with Bootstrap v5.3.9
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <!-- Vendor JS Files -->
+  <script defer src="assets/vendor/aos/aos.js"></script>
+  <script defer src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script defer src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script defer src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script defer src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+
+  <!-- Main JS File -->
+  <script defer src="assets/js/main.js"></script>
+
 </head>
 
 <body class="index-page">
 
+  <!--------- Header Section Start --------->
+  <button type="button" class="header-toggle d-xl-none" aria-label="Open navigation" aria-controls="header" aria-expanded="false"><i class="bi bi-list" aria-hidden="true"></i></button>
   <header id="header" class="header dark-background d-flex flex-column justify-content-center">
-    <i class="header-toggle d-xl-none bi bi-list"></i>
 
     <div class="header-container d-flex flex-column align-items-start">
-      <nav id="navmenu" class="navmenu">
+      <nav id="navmenu" class="navmenu" aria-label="Main navigation">
         <ul>
-          <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i>Home</a></li>
+          <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i> Home</a></li>
           <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
+          <li><a href="#skills"><i class="bi bi-code-slash navicon"></i> Skills</a></li>
           <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
           <li><a href="#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
           <li><a href="#services"><i class="bi bi-hdd-stack navicon"></i> Services</a></li>
-          <li class="dropdown"><a href="#"><i class="bi bi-menu-button navicon"></i> <span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-            <ul>
-              <li><a href="#">Dropdown 1</a></li>
-              <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-                <ul>
-                  <li><a href="#">Deep Dropdown 1</a></li>
-                  <li><a href="#">Deep Dropdown 2</a></li>
-                  <li><a href="#">Deep Dropdown 3</a></li>
-                  <li><a href="#">Deep Dropdown 4</a></li>
-                  <li><a href="#">Deep Dropdown 5</a></li>
-                </ul>
-              </li>
-              <li><a href="#">Dropdown 2</a></li>
-              <li><a href="#">Dropdown 3</a></li>
-              <li><a href="#">Dropdown 4</a></li>
-            </ul>
-          </li>
+          <li><a href="#testimonials"><i class="bi bi-chat-square-quote navicon"></i> Testimonials</a></li>
           <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
         </ul>
       </nav>
 
       <div class="social-links text-center">
-        <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
-        <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
-        <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
-        <a href="#" class="google-plus"><i class="bi bi-skype"></i></a>
-        <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
+        <a href="https://www.facebook.com/mr.kushalmukherjee/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        <a href="https://www.linkedin.com/in/kushal-mukherjee-dev/" class="linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="https://github.com/mrkushal-web" class="github" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="mailto:www.kushalmukherjee@gmail.com" class="email" aria-label="Email"><i class="bi bi-envelope"></i></a>
+        <a href="https://wa.me/917407032908?text=Hi%20Kushal%2C%20I%20reviewed%20your%20portfolio%20and%20would%20like%20to%20connect." class="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
       </div>
-
     </div>
-
   </header>
+  <!---------- Header Section End ---------->
 
   <main class="main">
 
-    <!-- Hero Section -->
+    <!--------- Hero Section Start --------->
     <section id="hero" class="hero section">
-
       <div class="background-elements">
         <div class="bg-circle circle-1"></div>
         <div class="bg-circle circle-2"></div>
       </div>
-
       <div class="hero-content">
-
         <div class="container">
           <div class="row align-items-center">
-
-            <div class="col-lg-6" data-aos="fade-right" data-aos-delay="100">
+            <div class="col-lg-6">
               <div class="hero-text">
-                <h1>Snap<span class="accent-text">Folio</span></h1>
-                <h2>Alexander Chen</h2>
-                <p class="lead">I'm a <span class="typed" data-typed-items="UI/UX Designer, Web Developer, Brand Strategist, Creative Director"></span></p>
-                <p class="description">Passionate about creating exceptional digital experiences that blend innovative design with functional development. Let's bring your vision to life.</p>
-
+                <h1>Kushal <span class="accent-text">Mukherjee</span></h1>
+                <h2>Senior Web Developer</h2>
+                <p class="lead">I'm a <span class="typed" data-typed-items="WordPress Developer, WooCommerce Developer, PHP Developer, Web Developer"></span></p>
+                <p class="description">With 6+ years of experience, I build scalable WordPress solutions that streamline operations, enhance user experience, and drive business growth.</p>
                 <div class="hero-actions">
                   <a href="#portfolio" class="btn btn-primary">View My Work</a>
-                  <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                  <a href="assets/resume/Kushal-Mukherjee-CV.pdf" class="btn btn-outline" download>Download CV <i class="bi bi-download me-2"></i></a>
                 </div>
-
                 <div class="social-links">
-                  <a href="#"><i class="bi bi-dribbble"></i></a>
-                  <a href="#"><i class="bi bi-behance"></i></a>
-                  <a href="#"><i class="bi bi-github"></i></a>
-                  <a href="#"><i class="bi bi-linkedin"></i></a>
+                  <a href="https://www.facebook.com/mr.kushalmukherjee/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                  <a href="https://www.linkedin.com/in/kushal-mukherjee-dev/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                  <a href="https://github.com/mrkushal-web" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                  <a href="mailto:www.kushalmukherjee@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+                  <a href="https://wa.me/917407032908?text=Hi%20Kushal%2C%20I%20reviewed%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
                 </div>
               </div>
             </div>
-
-            <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="col-lg-6">
               <div class="hero-visual">
                 <div class="profile-container">
                   <div class="profile-background"></div>
-                  <img src="assets/img/profile/profile-2.webp" alt="Alexander Chen" class="profile-image">
+                  <img src="assets/img/profile/kushal-hero.webp" alt="Kushal Mukherjee - Senior Web Developer" class="profile-image" width="800" height="995" fetchpriority="high">
                 </div>
               </div>
             </div>
-
           </div>
         </div>
       </div>
+    </section>
+    <!---------- Hero Section End ---------->
 
-    </section><!-- /Hero Section -->
-
-    <!-- About Section -->
+    <!--------- About Section Start --------->
     <section id="about" class="about section">
-
       <div class="container" data-aos="fade-up" data-aos-delay="100">
-
         <div class="row">
           <div class="col-lg-5" data-aos="zoom-in" data-aos-delay="200">
             <div class="profile-card">
               <div class="profile-header">
                 <div class="profile-image">
-                  <img src="assets/img/profile/profile-square-3.webp" alt="Profile Image" class="img-fluid">
+                  <img src="assets/img/profile/kushal-about.webp" alt="Kushal Mukherjee" class="img-fluid" loading="lazy" width="320" height="320" decoding="async">
                 </div>
                 <div class="profile-badge">
                   <i class="bi bi-check-circle-fill"></i>
                 </div>
               </div>
-
               <div class="profile-content">
-                <h3>Marcus Thompson</h3>
-                <p class="profession">Creative Director &amp; Developer</p>
-
+                <h3>Kushal Mukherjee</h3>
+                <p class="profession">Senior Web Developer</p>
                 <div class="contact-links">
-                  <a href="mailto:marcus@example.com" class="contact-item">
+                  <a href="mailto:www.kushalmukherjee@gmail.com" class="contact-item">
                     <i class="bi bi-envelope"></i>
-                    marcus@example.com
+                    <span>www.kushalmukherjee@gmail.com</span>
                   </a>
-                  <a href="tel:+15551234567" class="contact-item">
+                  <a href="tel:+917407032908" class="contact-item">
                     <i class="bi bi-telephone"></i>
-                    +1 (555) 123-4567
+                    <span>+91 74070 32908</span>
                   </a>
-                  <a href="#" class="contact-item">
+                  <a href="#contact" class="contact-item">
                     <i class="bi bi-geo-alt"></i>
-                    San Francisco, CA
+                    <span>West Bengal, India</span>
                   </a>
                 </div>
               </div>
             </div>
           </div>
-
           <div class="col-lg-7" data-aos="fade-left" data-aos-delay="300">
             <div class="about-content">
               <div class="section-header">
                 <span class="badge-text">Get to Know Me</span>
-                <h2>Passionate About Creating Digital Experiences</h2>
+                <h2>Building Websites That Solve Business Problems</h2>
               </div>
-
               <div class="description">
-                <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
-
-                <p>Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur.</p>
+                <p>I am a Senior Web Developer with 6+ years of professional experience specializing in custom WordPress development, WooCommerce, PHP, MySQL and Advanced Custom Fields (ACF).</p>
+                <p>My expertise includes developing eCommerce stores, LMS platforms, membership websites and custom CMS solutions, along with website deployment, migration, hosting and DNS management.</p>
               </div>
-
               <div class="stats-grid">
                 <div class="stat-item">
                   <div class="stat-number">150+</div>
                   <div class="stat-label">Projects Completed</div>
                 </div>
                 <div class="stat-item">
-                  <div class="stat-number">5+</div>
+                  <div class="stat-number">6+</div>
                   <div class="stat-label">Years Experience</div>
                 </div>
                 <div class="stat-item">
@@ -199,12 +185,11 @@
                   <div class="stat-label">Client Satisfaction</div>
                 </div>
               </div>
-
               <div class="details-grid">
                 <div class="detail-row">
                   <div class="detail-item">
                     <span class="detail-label">Specialization</span>
-                    <span class="detail-value">UI/UX Design &amp; Development</span>
+                    <span class="detail-value">Custom WordPress Development</span>
                   </div>
                   <div class="detail-item">
                     <span class="detail-label">Experience Level</span>
@@ -214,21 +199,20 @@
                 <div class="detail-row">
                   <div class="detail-item">
                     <span class="detail-label">Education</span>
-                    <span class="detail-value">Computer Science, MIT</span>
+                    <span class="detail-value">Bachelor of Computer Applications, MAKAUT</span>
                   </div>
                   <div class="detail-item">
                     <span class="detail-label">Languages</span>
-                    <span class="detail-value">English, Spanish, French</span>
+                    <span class="detail-value">Bengali, English, Hindi</span>
                   </div>
                 </div>
               </div>
-
               <div class="cta-section">
-                <a href="#" class="btn btn-primary">
+                <a href="assets/resume/Kushal-Mukherjee-CV.pdf" class="btn btn-primary" download>
                   <i class="bi bi-download"></i>
                   Download Resume
                 </a>
-                <a href="#" class="btn btn-outline">
+                <a href="#contact" class="btn btn-outline">
                   <i class="bi bi-chat-dots"></i>
                   Let's Talk
                 </a>
@@ -236,848 +220,1061 @@
             </div>
           </div>
         </div>
-
       </div>
+    </section>
+    <!---------- About Section End ---------->
 
-    </section><!-- /About Section -->
-
-    <!-- Stats Section -->
+    <!--------- Statistics Section Start --------->
     <section id="stats" class="stats section light-background">
-
       <div class="container" data-aos="fade-up" data-aos-delay="100">
-
         <div class="row justify-content-center">
-          <div class="col-lg-10">
+          <div class="col-12">
             <div class="stats-wrapper">
+
               <div class="stats-item" data-aos="zoom-in" data-aos-delay="150">
                 <div class="icon-wrapper">
-                  <i class="bi bi-emoji-smile"></i>
+                  <i class="bi bi-wordpress"></i>
                 </div>
-                <span data-purecounter-start="0" data-purecounter-end="232" data-purecounter-duration="1" class="purecounter"></span>
-                <p>Happy Clients</p>
-              </div><!-- End Stats Item -->
+                <div class="count-box">
+                  <span data-purecounter-start="0" data-purecounter-end="70" data-purecounter-duration="1" class="purecounter"></span>
+                  <span class="count-symbol">+</span>
+                </div>
+                <p>Custom WordPress Themes</p>
+              </div>
 
               <div class="stats-item" data-aos="zoom-in" data-aos-delay="200">
                 <div class="icon-wrapper">
-                  <i class="bi bi-journal-richtext"></i>
+                  <i class="bi bi-cart-check"></i>
                 </div>
-                <span data-purecounter-start="0" data-purecounter-end="521" data-purecounter-duration="1" class="purecounter"></span>
-                <p>Projects</p>
-              </div><!-- End Stats Item -->
+                <div class="count-box">
+                  <span data-purecounter-start="0" data-purecounter-end="30" data-purecounter-duration="1" class="purecounter"></span>
+                  <span class="count-symbol">+</span>
+                </div>
+                <p>WooCommerce Stores</p>
+              </div>
 
               <div class="stats-item" data-aos="zoom-in" data-aos-delay="250">
                 <div class="icon-wrapper">
-                  <i class="bi bi-headset"></i>
+                  <i class="bi bi-people-fill"></i>
                 </div>
-                <span data-purecounter-start="0" data-purecounter-end="1463" data-purecounter-duration="1" class="purecounter"></span>
-                <p>Hours Of Support</p>
-              </div><!-- End Stats Item -->
+                <div class="count-box">
+                  <span data-purecounter-start="0" data-purecounter-end="10" data-purecounter-duration="1" class="purecounter"></span>
+                  <span class="count-symbol">+</span>
+                </div>
+                <p>LMS & Membership Platforms</p>
+              </div>
 
               <div class="stats-item" data-aos="zoom-in" data-aos-delay="300">
                 <div class="icon-wrapper">
-                  <i class="bi bi-people"></i>
+                  <i class="bi bi-cloud-arrow-up"></i>
                 </div>
-                <span data-purecounter-start="0" data-purecounter-end="15" data-purecounter-duration="1" class="purecounter"></span>
-                <p>Hard Workers</p>
-              </div><!-- End Stats Item -->
+                <div class="count-box">
+                  <span data-purecounter-start="0" data-purecounter-end="120" data-purecounter-duration="1" class="purecounter"></span>
+                  <span class="count-symbol">+</span>
+                </div>
+                <p>Website Deployments</p>
+              </div>
+
             </div>
           </div>
         </div>
-
       </div>
+    </section>
+    <!---------- Statistics Section End ---------->
 
-    </section><!-- /Stats Section -->
-
-    <!-- Skills Section -->
+    <!--------- Skills Section Start --------->
     <section id="skills" class="skills section">
-
-      <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>Skills</h2>
-        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
-      </div><!-- End Section Title -->
-
+        <p>Technical expertise in WordPress development, custom web solutions and website deployment.</p>
+      </div>
       <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row">
+        <div class="row gy-4">
           <div class="col-lg-6">
             <div class="skills-category" data-aos="fade-up" data-aos-delay="200">
-              <h3>Front-end Development</h3>
-              <div class="skills-animation">
-                <div class="skill-item">
-                  <div class="d-flex justify-content-between align-items-center">
-                    <h4>HTML/CSS</h4>
-                    <span class="skill-percentage">95%</span>
-                  </div>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-                  </div>
-                  <div class="skill-tooltip">Expert level knowledge of semantic HTML5 and modern CSS3 techniques</div>
-                </div>
-
-                <div class="skill-item">
-                  <div class="d-flex justify-content-between align-items-center">
-                    <h4>JavaScript</h4>
-                    <span class="skill-percentage">85%</span>
-                  </div>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                  </div>
-                  <div class="skill-tooltip">Strong proficiency in ES6+, DOM manipulation, and modern frameworks</div>
-                </div>
-
-                <div class="skill-item">
-                  <div class="d-flex justify-content-between align-items-center">
-                    <h4>React</h4>
-                    <span class="skill-percentage">80%</span>
-                  </div>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-                  </div>
-                  <div class="skill-tooltip">Experience with React hooks, state management, and component architecture</div>
-                </div>
+              <h3><i class="bi bi-wordpress"></i> WordPress Development</h3>
+              <div class="skill-list">
+                <span>Custom Theme Development</span>
+                <span>WooCommerce</span>
+                <span>Advanced Custom Fields (ACF)</span>
+                <span>Elementor</span>
+                <span>WP Bakery</span>
+                <span>PSD to WordPress</span>
+                <span>HTML to WordPress</span>
+                <span>CMS Development</span>
               </div>
-            </div><!-- End Frontend Skills -->
+            </div>
           </div>
-
           <div class="col-lg-6">
             <div class="skills-category" data-aos="fade-up" data-aos-delay="300">
-              <h3>Back-end Development</h3>
-              <div class="skills-animation">
-                <div class="skill-item">
-                  <div class="d-flex justify-content-between align-items-center">
-                    <h4>Node.js</h4>
-                    <span class="skill-percentage">75%</span>
-                  </div>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-                  </div>
-                  <div class="skill-tooltip">Server-side JavaScript development with Express and REST APIs</div>
-                </div>
-
-                <div class="skill-item">
-                  <div class="d-flex justify-content-between align-items-center">
-                    <h4>Python</h4>
-                    <span class="skill-percentage">70%</span>
-                  </div>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-                  </div>
-                  <div class="skill-tooltip">Python development with Django and data analysis tools</div>
-                </div>
-
-                <div class="skill-item">
-                  <div class="d-flex justify-content-between align-items-center">
-                    <h4>SQL</h4>
-                    <span class="skill-percentage">65%</span>
-                  </div>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
-                  </div>
-                  <div class="skill-tooltip">Database design, optimization, and complex queries</div>
-                </div>
+              <h3><i class="bi bi-code-slash"></i> Frontend Development</h3>
+              <div class="skill-list">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>Sass</span>
+                <span>JavaScript</span>
+                <span>jQuery</span>
+                <span>Bootstrap</span>
+                <span>AJAX</span>
+                <span>Responsive Web Design</span>
               </div>
-            </div><!-- End Backend Skills -->
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="skills-category" data-aos="fade-up" data-aos-delay="200">
+              <h3><i class="bi bi-database"></i> Backend &amp; Business Solutions</h3>
+              <div class="skill-list">
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>eCommerce Development</span>
+                <span>LMS Development</span>
+                <span>Membership Platforms</span>
+                <span>Business Process Automation</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="skills-category" data-aos="fade-up" data-aos-delay="300">
+              <h3><i class="bi bi-server"></i> Hosting &amp; Website Management</h3>
+              <div class="skill-list">
+                <span>Web Hosting</span>
+                <span>Website Deployment</span>
+                <span>Website Migration</span>
+                <span>DNS Management</span>
+                <span>Domain Management</span>
+                <span>Website Maintenance</span>
+                <span>Performance Optimization</span>
+                <span>Basic SEO</span>
+              </div>
+            </div>
           </div>
         </div>
-
       </div>
+    </section>
+    <!---------- Skills Section End ---------->
 
-    </section><!-- /Skills Section -->
-
-    <!-- Resume Section -->
+    <!--------- Resume Section Start --------->
     <section id="resume" class="resume section">
-
-      <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>Resume</h2>
-        <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
-      </div><!-- End Section Title -->
-
+        <p>Explore my professional journey, technical expertise and educational background.<br>Over 6 years of experience delivering scalable WordPress solutions and business-focused web development.</p>
+      </div>
       <div class="container" data-aos="fade-up" data-aos-delay="100">
-
         <div class="row gy-4">
-          <!-- Left column with summary and contact -->
           <div class="col-lg-4">
             <div class="resume-side" data-aos="fade-right" data-aos-delay="100">
               <div class="profile-img mb-4">
-                <img src="assets/img/profile/profile-square-2.webp" alt="Profile" class="img-fluid rounded">
+                <img src="assets/img/profile/kushal-resume.webp" alt="Kushal Mukherjee - Senior Web Developer" class="img-fluid rounded" loading="lazy" width="640" height="804" decoding="async">
               </div>
-
               <h3>Professional Summary</h3>
-              <p>Driven software architect with expertise in developing scalable, high-performance enterprise solutions. Passionate about leveraging cutting-edge technologies to solve complex business challenges.</p>
-
+              <p>Senior Web Developer with 6+ years of professional experience in custom WordPress development, WooCommerce, PHP, MySQL and ACF. Experienced in building scalable web solutions, automating business processes and managing websites from development to production.</p>
               <h3 class="mt-4">Contact Information</h3>
               <ul class="contact-info list-unstyled">
-                <li><i class="bi bi-geo-alt"></i> 742 Evergreen Terrace, Springfield, MA 02101</li>
-                <li><i class="bi bi-envelope"></i> contact@example.com</li>
-                <li><i class="bi bi-phone"></i> +1 (555) 123-4567</li>
-                <li><i class="bi bi-linkedin"></i> linkedin.com/in/example</li>
+                <li><i class="bi bi-geo-alt"></i> West Bengal, India</li>
+                <li><i class="bi bi-envelope"></i> <a href="mailto:www.kushalmukherjee@gmail.com">www.kushalmukherjee@gmail.com</a></li>
+                <li><i class="bi bi-phone"></i> <a href="tel:+917407032908">+91 74070 32908</a></li>
+                <li><i class="bi bi-linkedin"></i> <a href="https://www.linkedin.com/in/kushal-mukherjee-dev/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></li>
+                <li><i class="bi bi-github"></i> <a href="https://github.com/mrkushal-web" target="_blank" rel="noopener noreferrer">GitHub Profile</a></li>
               </ul>
-
-              <div class="skills-animation mt-4">
-                <h3>Technical Skills</h3>
-                <div class="skill-item">
-                  <div class="d-flex justify-content-between">
-                    <span>Web Development</span>
-                    <span>95%</span>
-                  </div>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-                  </div>
-                </div>
-
-                <div class="skill-item">
-                  <div class="d-flex justify-content-between">
-                    <span>UI/UX Design</span>
-                    <span>85%</span>
-                  </div>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                  </div>
-                </div>
-
-                <div class="skill-item">
-                  <div class="d-flex justify-content-between">
-                    <span>Cloud Architecture</span>
-                    <span>90%</span>
-                  </div>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                  </div>
-                </div>
-
-                <div class="skill-item">
-                  <div class="d-flex justify-content-between">
-                    <span>Project Management</span>
-                    <span>80%</span>
-                  </div>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-                  </div>
-                </div>
+              <div class="core-expertise mt-4">
+                <h3>Core Expertise</h3>
+                <ul class="contact-info list-unstyled">
+                  <li><i class="bi bi-check-circle"></i> WordPress Development</li>
+                  <li><i class="bi bi-check-circle"></i> Custom Theme Development</li>
+                  <li><i class="bi bi-check-circle"></i> WooCommerce Development</li>
+                  <li><i class="bi bi-check-circle"></i> PHP &amp; MySQL</li>
+                  <li><i class="bi bi-check-circle"></i> Advanced Custom Fields (ACF)</li>
+                  <li><i class="bi bi-check-circle"></i> PSD to WordPress Conversion</li>
+                  <li><i class="bi bi-check-circle"></i> Responsive Web Development</li>
+                  <li><i class="bi bi-check-circle"></i> Custom CMS Development</li>
+                  <li><i class="bi bi-check-circle"></i> Learning Management Systems</li>
+                  <li><i class="bi bi-check-circle"></i> Membership &amp; Subscription Platforms</li>
+                  <li><i class="bi bi-check-circle"></i> Business Process Automation</li>
+                  <li><i class="bi bi-check-circle"></i> Website Performance Optimization</li>
+                  <li><i class="bi bi-check-circle"></i> Search Engine Optimization (SEO)</li>
+                  <li><i class="bi bi-check-circle"></i> Website Deployment &amp; Migration</li>
+                  <li><i class="bi bi-check-circle"></i> Hosting &amp; DNS Management</li>
+                </ul>
               </div>
+              <a href="assets/resume/Kushal-Mukherjee-CV.pdf" class="resume-download" download><i class="bi bi-download"></i> Download Resume</a>
             </div>
           </div>
-
-          <!-- Right column with experience and education -->
           <div class="col-lg-8 ps-4 ps-lg-5">
-            <!-- Experience Section -->
+            <!--------- Professional Experience Start --------->
             <div class="resume-section" data-aos="fade-up">
               <h3><i class="bi bi-briefcase me-2"></i>Professional Experience</h3>
-
               <div class="resume-item">
-                <h4>Senior Software Architect</h4>
-                <h5>2022 - Present</h5>
-                <p class="company"><i class="bi bi-building"></i> Tech Innovations Inc.</p>
+                <h4>Senior Web Developer</h4>
+                <h5>Feb 2026 - Present</h5>
+                <p class="company"><i class="bi bi-building"></i> Topsia Website Designs</p>
                 <ul>
-                  <li>Lead the architectural design and implementation of enterprise-scale applications</li>
-                  <li>Mentor team of 12 developers and establish technical best practices</li>
-                  <li>Drive adoption of microservices architecture and cloud-native solutions</li>
-                  <li>Reduce system downtime by 75% through improved architecture and monitoring</li>
+                  <li>Develop custom WordPress themes and scalable, business-focused websites.</li>
+                  <li>Build WooCommerce stores and dynamic CMS solutions using PHP, MySQL and ACF.</li>
+                  <li>Develop and customize membership and subscription-based platforms.</li>
+                  <li>Automate repetitive business processes and simplify content management.</li>
+                  <li>Optimize website performance, responsiveness, usability and SEO.</li>
+                  <li>Manage website deployments, migrations, hosting and DNS configurations.</li>
                 </ul>
               </div>
-
               <div class="resume-item">
-                <h4>Lead Developer</h4>
-                <h5>2019 - 2022</h5>
-                <p class="company"><i class="bi bi-building"></i> Digital Solutions Corp.</p>
+                <h4>WordPress Developer</h4>
+                <h5>Aug 2023 - Dec 2025</h5>
+                <p class="company"><i class="bi bi-building"></i> Sleek InfoSolutions Pvt. Ltd.</p>
                 <ul>
-                  <li>Spearheaded development of company's flagship product reaching 1M+ users</li>
-                  <li>Implemented CI/CD pipeline reducing deployment time by 60%</li>
-                  <li>Managed team of 8 developers across multiple projects</li>
-                  <li>Increased code test coverage from 45% to 90%</li>
+                  <li>Developed custom WordPress websites tailored to client requirements.</li>
+                  <li>Built dynamic functionalities using PHP, MySQL and ACF.</li>
+                  <li>Developed WooCommerce stores, LMS, membership and subscription platforms.</li>
+                  <li>Converted PSD designs into responsive WordPress themes.</li>
+                  <li>Implemented interactive functionalities using JavaScript, jQuery and AJAX.</li>
+                </ul>
+              </div>
+              <div class="resume-item">
+                <h4>Web Developer</h4>
+                <h5>Nov 2022 - Jul 2023</h5>
+                <p class="company"><i class="bi bi-building"></i> GreenReef Web</p>
+                <ul>
+                  <li>Developed responsive and user-friendly WordPress websites.</li>
+                  <li>Customized WordPress themes and implemented dynamic functionalities.</li>
+                  <li>Integrated frontend and backend components using PHP and MySQL.</li>
+                  <li>Resolved technical issues and improved website usability.</li>
+                </ul>
+              </div>
+              <div class="resume-item">
+                <h4>WordPress Developer</h4>
+                <h5>Aug 2022 - Oct 2022</h5>
+                <p class="company"><i class="bi bi-building"></i> Cyber Intelligence Solutions</p>
+                <ul>
+                  <li>Developed and customized WordPress websites based on project requirements.</li>
+                  <li>Implemented responsive layouts and dynamic content functionality.</li>
+                  <li>Maintained website functionality and resolved technical issues.</li>
+                </ul>
+              </div>
+              <div class="resume-item">
+                <h4>WordPress Developer</h4>
+                <h5>Jul 2021 - Jul 2022</h5>
+                <p class="company"><i class="bi bi-building"></i> Pretrendy Solution</p>
+                <ul>
+                  <li>Developed responsive WordPress websites and customized WordPress themes.</li>
+                  <li>Converted PSD designs into functional WordPress websites.</li>
+                  <li>Built and customized website layouts using Elementor and Bootstrap.</li>
+                  <li>Implemented custom functionalities using PHP, JavaScript and jQuery.</li>
+                </ul>
+              </div>
+              <div class="resume-item">
+                <h4>Frontend Developer</h4>
+                <h5>Feb 2021 - Jul 2021</h5>
+                <p class="company"><i class="bi bi-building"></i> Bongtech Solution Pvt. Ltd.</p>
+                <ul>
+                  <li>Converted UI designs into responsive and functional web interfaces.</li>
+                  <li>Developed frontend layouts using HTML5, CSS3, Bootstrap, JavaScript and jQuery.</li>
+                  <li>Ensured mobile responsiveness and cross-browser compatibility.</li>
+                </ul>
+              </div>
+              <div class="resume-item">
+                <h4>Web Developer</h4>
+                <h5>Oct 2020 - Feb 2021</h5>
+                <p class="company"><i class="bi bi-building"></i> JR Software</p>
+                <ul>
+                  <li>Developed and maintained websites using HTML, CSS, JavaScript and PHP.</li>
+                  <li>Implemented responsive layouts and interactive web components.</li>
+                  <li>Assisted with website customization, debugging and technical maintenance.</li>
                 </ul>
               </div>
             </div>
+            <!---------- Professional Experience End ---------->
 
-            <!-- Education Section -->
+            <!--------- Education Section Start --------->
             <div class="resume-section" data-aos="fade-up" data-aos-delay="100">
               <h3><i class="bi bi-mortarboard me-2"></i>Education</h3>
-
               <div class="resume-item">
-                <h4>Master of Science in Computer Science</h4>
-                <h5>2017 - 2019</h5>
-                <p class="company"><i class="bi bi-building"></i> Stanford University</p>
-                <p>Specialized in Artificial Intelligence and Machine Learning. Graduated with honors.</p>
+                <h4>Bachelor of Computer Applications (BCA)</h4>
+                <h5>2017 - 2020</h5>
+                <p class="company"><i class="bi bi-building"></i> Maulana Abul Kalam Azad University of Technology (MAKAUT)</p>
               </div>
-
               <div class="resume-item">
-                <h4>Bachelor of Science in Software Engineering</h4>
-                <h5>2013 - 2017</h5>
-                <p class="company"><i class="bi bi-building"></i> MIT</p>
-                <p>Dean's List all semesters. Led university's coding club.</p>
+                <h4>Higher Secondary</h4>
+                <h5>2015 - 2017</h5>
+                <p class="company"><i class="bi bi-building"></i> West Bengal Council of Higher Secondary Education (WBCHSE)</p>
               </div>
-            </div>
-
-            <!-- Certifications Section -->
-            <div class="resume-section" data-aos="fade-up" data-aos-delay="200">
-              <h3><i class="bi bi-award me-2"></i>Certifications</h3>
-
               <div class="resume-item">
-                <h4>AWS Certified Solutions Architect - Professional</h4>
-                <h5>2023</h5>
-              </div>
-
-              <div class="resume-item">
-                <h4>Google Cloud Professional Architect</h4>
-                <h5>2022</h5>
+                <h4>Secondary Education</h4>
+                <h5>2014 - 2015</h5>
+                <p class="company"><i class="bi bi-building"></i> West Bengal Board of Secondary Education (WBBSE)</p>
               </div>
             </div>
+            <!---------- Education Section End ---------->
           </div>
         </div>
-
       </div>
+    </section>
+    <!---------- Resume Section End ---------->
 
-    </section><!-- /Resume Section -->
-
-    <!-- Portfolio Section -->
+    <!--------- Portfolio Section Start --------->
     <section id="portfolio" class="portfolio section">
-
-      <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>Portfolio</h2>
-        <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
-      </div><!-- End Section Title -->
-
+        <p>Explore my selected projects across custom WordPress development, eCommerce and dynamic web platforms.<br>Each project reflects my approach to building functional, scalable and business-focused digital solutions.</p>
+      </div>
       <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
-
-          <div class="row">
-            <div class="col-lg-3 filter-sidebar">
-              <div class="filters-wrapper" data-aos="fade-right" data-aos-delay="150">
-                <ul class="portfolio-filters isotope-filters">
-                  <li data-filter="*" class="filter-active">All Projects</li>
-                  <li data-filter=".filter-photography">Photography</li>
-                  <li data-filter=".filter-design">Design</li>
-                  <li data-filter=".filter-automotive">Automotive</li>
-                  <li data-filter=".filter-nature">Nature</li>
-                </ul>
+        <div class="isotope-layout" data-default-filter="*" data-layout="fitRows" data-sort="original-order">
+          <div class="filters-wrapper">
+            <ul class="portfolio-filters isotope-filters">
+              <li class="filter-active" data-filter="*"><button type="button" aria-pressed="true">All Projects</button></li>
+              <li data-filter=".filter-ecommerce"><button type="button" aria-pressed="false">E-Commerce</button></li>
+              <li data-filter=".filter-cms"><button type="button" aria-pressed="false">CMS</button></li>
+              <li data-filter=".filter-custom-theme"><button type="button" aria-pressed="false">Custom Theme</button></li>
+              <li data-filter=".filter-page-builder"><button type="button" aria-pressed="false">Page Builder</button></li>
+              <li data-filter=".filter-frontend"><button type="button" aria-pressed="false">Frontend</button></li>
+            </ul>
+          </div>
+          <div class="row gy-4 portfolio-container isotope-container">
+            <!--------- Bangla Bibaho Panjika Start --------->
+            <div class="col-xl-4 col-md-6 portfolio-item isotope-item filter-ecommerce">
+              <div class="portfolio-wrap">
+                <div class="portfolio-image">
+                  <img src="assets/img/portfolio/Bangla-Bibaho-Panjika.webp" class="img-fluid" alt="Bangla Bibaho Panjika website screenshot" loading="lazy" width="800" height="600" decoding="async">
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/Bangla-Bibaho-Panjika-large.webp" class="glightbox" data-gallery="portfolio-gallery" title="Bangla Bibaho Panjika" aria-label="Preview Bangla Bibaho Panjika"><i class="bi bi-zoom-in"></i></a>
+                    <a href="https://banglabibahopanjika.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Bangla Bibaho Panjika"><i class="bi bi-box-arrow-up-right"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <h3>Bangla Bibaho Panjika</h3>
+                  <p>Digital Product eCommerce</p>
+                  <div class="portfolio-tags" tabindex="0" aria-label="Project features">
+                    <span>PDF Products</span>
+                    <span>Cart</span>
+                    <span>Accounts</span>
+                  </div>
+                </div>
               </div>
             </div>
-
-            <div class="col-lg-9">
-              <div class="row gy-4 portfolio-container isotope-container" data-aos="fade-up" data-aos-delay="200">
-
-                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-photography">
-                  <div class="portfolio-wrap">
-                    <img src="assets/img/portfolio/portfolio-portrait-1.webp" class="img-fluid" alt="Portfolio Image" loading="lazy">
-                    <div class="portfolio-info">
-                      <div class="content">
-                        <span class="category">Photography</span>
-                        <h4>Capturing Moments</h4>
-                        <div class="portfolio-links">
-                          <a href="assets/img/portfolio/portfolio-portrait-1.webp" class="glightbox" title="Capturing Moments"><i class="bi bi-plus-lg"></i></a>
-                          <a href="portfolio-details.html" title="More Details"><i class="bi bi-arrow-right"></i></a>
-                        </div>
-                      </div>
-                    </div>
+            <!---------- Bangla Bibaho Panjika End ---------->
+            <!--------- Mufasa Biltong Start --------->
+            <div class="col-xl-4 col-md-6 portfolio-item isotope-item filter-ecommerce">
+              <div class="portfolio-wrap">
+                <div class="portfolio-image">
+                  <img src="assets/img/portfolio/Mufasa.webp" class="img-fluid" alt="Mufasa Biltong website screenshot" loading="lazy" width="800" height="600" decoding="async">
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/Mufasa-large.webp" class="glightbox" data-gallery="portfolio-gallery" title="Mufasa Biltong" aria-label="Preview Mufasa Biltong"><i class="bi bi-zoom-in"></i></a>
+                    <a href="https://mufasabiltong.com.au/" target="_blank" rel="noopener noreferrer" aria-label="Visit Mufasa Biltong"><i class="bi bi-box-arrow-up-right"></i></a>
                   </div>
-                </div><!-- End Portfolio Item -->
-
-                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-design">
-                  <div class="portfolio-wrap">
-                    <img src="assets/img/portfolio/portfolio-2.webp" class="img-fluid" alt="Portfolio Image" loading="lazy">
-                    <div class="portfolio-info">
-                      <div class="content">
-                        <span class="category">Web Design</span>
-                        <h4>Woodcraft Design</h4>
-                        <div class="portfolio-links">
-                          <a href="assets/img/portfolio/portfolio-2.webp" class="glightbox" title="Woodcraft Design"><i class="bi bi-plus-lg"></i></a>
-                          <a href="portfolio-details.html" title="More Details"><i class="bi bi-arrow-right"></i></a>
-                        </div>
-                      </div>
-                    </div>
+                </div>
+                <div class="portfolio-info">
+                  <h3>Mufasa Biltong</h3>
+                  <p>Food &amp; Grocery eCommerce</p>
+                  <div class="portfolio-tags" tabindex="0" aria-label="Project features">
+                    <span>Variations</span>
+                    <span>Shopping Cart</span>
+                    <span>Online Store</span>
                   </div>
-                </div><!-- End Portfolio Item -->
-
-                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-automotive">
-                  <div class="portfolio-wrap">
-                    <img src="assets/img/portfolio/portfolio-portrait-2.webp" class="img-fluid" alt="Portfolio Image" loading="lazy">
-                    <div class="portfolio-info">
-                      <div class="content">
-                        <span class="category">Automotive</span>
-                        <h4>Classic Beauty</h4>
-                        <div class="portfolio-links">
-                          <a href="assets/img/portfolio/portfolio-portrait-2.webp" class="glightbox" title="Classic Beauty"><i class="bi bi-plus-lg"></i></a>
-                          <a href="portfolio-details.html" title="More Details"><i class="bi bi-arrow-right"></i></a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div><!-- End Portfolio Item -->
-
-                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-nature">
-                  <div class="portfolio-wrap">
-                    <img src="assets/img/portfolio/portfolio-portrait-4.webp" class="img-fluid" alt="Portfolio Image" loading="lazy">
-                    <div class="portfolio-info">
-                      <div class="content">
-                        <span class="category">Nature</span>
-                        <h4>Natural Growth</h4>
-                        <div class="portfolio-links">
-                          <a href="assets/img/portfolio/portfolio-portrait-4.webp" class="glightbox" title="Natural Growth"><i class="bi bi-plus-lg"></i></a>
-                          <a href="portfolio-details.html" title="More Details"><i class="bi bi-arrow-right"></i></a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div><!-- End Portfolio Item -->
-
-                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-photography">
-                  <div class="portfolio-wrap">
-                    <img src="assets/img/portfolio/portfolio-5.webp" class="img-fluid" alt="Portfolio Image" loading="lazy">
-                    <div class="portfolio-info">
-                      <div class="content">
-                        <span class="category">Photography</span>
-                        <h4>Urban Stories</h4>
-                        <div class="portfolio-links">
-                          <a href="assets/img/portfolio/portfolio-5.webp" class="glightbox" title="Urban Stories"><i class="bi bi-plus-lg"></i></a>
-                          <a href="portfolio-details.html" title="More Details"><i class="bi bi-arrow-right"></i></a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div><!-- End Portfolio Item -->
-
-                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-design">
-                  <div class="portfolio-wrap">
-                    <img src="assets/img/portfolio/portfolio-6.webp" class="img-fluid" alt="Portfolio Image" loading="lazy">
-                    <div class="portfolio-info">
-                      <div class="content">
-                        <span class="category">Web Design</span>
-                        <h4>Digital Experience</h4>
-                        <div class="portfolio-links">
-                          <a href="assets/img/portfolio/portfolio-6.webp" class="glightbox" title="Digital Experience"><i class="bi bi-plus-lg"></i></a>
-                          <a href="portfolio-details.html" title="More Details"><i class="bi bi-arrow-right"></i></a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div><!-- End Portfolio Item -->
-
-              </div><!-- End Portfolio Container -->
+                </div>
+              </div>
             </div>
+            <!---------- Mufasa Biltong End ---------->
+            <!--------- Noor Leathers Start --------->
+            <div class="col-xl-4 col-md-6 portfolio-item isotope-item filter-cms filter-custom-theme">
+              <div class="portfolio-wrap">
+                <div class="portfolio-image">
+                  <img src="assets/img/portfolio/Noor-Leathers.webp" class="img-fluid" alt="Noor Leathers website screenshot" loading="lazy" width="800" height="600" decoding="async">
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/Noor-Leathers-large.webp" class="glightbox" data-gallery="portfolio-gallery" title="Noor Leathers" aria-label="Preview Noor Leathers"><i class="bi bi-zoom-in"></i></a>
+                    <a href="https://noorleathers.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Noor Leathers"><i class="bi bi-box-arrow-up-right"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <h3>Noor Leathers</h3>
+                  <p>B2B Leather Manufacturing &amp; Export Catalogue</p>
+                  <div class="portfolio-tags" tabindex="0" aria-label="Project features">
+                    <span>Catalogue</span>
+                    <span>Dynamic CMS</span>
+                    <span>Quotes</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!---------- Noor Leathers End ---------->
+            <!--------- Relax Seating System Start --------->
+            <div class="col-xl-4 col-md-6 portfolio-item isotope-item filter-custom-theme filter-cms">
+              <div class="portfolio-wrap">
+                <div class="portfolio-image">
+                  <img src="assets/img/portfolio/Relax-Seating-System.webp" class="img-fluid" alt="Relax Seating System website screenshot" loading="lazy" width="800" height="600" decoding="async">
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/Relax-Seating-System-large.webp" class="glightbox" data-gallery="portfolio-gallery" title="Relax Seating System" aria-label="Preview Relax Seating System"><i class="bi bi-zoom-in"></i></a>
+                    <a href="https://relaxseatingsystem.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Relax Seating System"><i class="bi bi-box-arrow-up-right"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <h3>Relax Seating System</h3>
+                  <p>Furniture Product Catalogue</p>
+                  <div class="portfolio-tags" tabindex="0" aria-label="Project features">
+                    <span>Catalogue</span>
+                    <span>Quotes</span>
+                    <span>Brochures</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!---------- Relax Seating System End ---------->
+            <!--------- Better Moments Start --------->
+            <div class="col-xl-4 col-md-6 portfolio-item isotope-item filter-custom-theme">
+              <div class="portfolio-wrap">
+                <div class="portfolio-image">
+                  <img src="assets/img/portfolio/BetterMoments.webp" class="img-fluid" alt="Better Moments website screenshot" loading="lazy" width="800" height="600" decoding="async">
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/BetterMoments-large.webp" class="glightbox" data-gallery="portfolio-gallery" title="Better Moments" aria-label="Preview Better Moments"><i class="bi bi-zoom-in"></i></a>
+                    <a href="https://bettermoments.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Better Moments"><i class="bi bi-box-arrow-up-right"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <h3>Better Moments</h3>
+                  <p>Photography Workshop Booking</p>
+                  <div class="portfolio-tags" tabindex="0" aria-label="Project features">
+                    <span>Workshops</span>
+                    <span>Reservations</span>
+                    <span>Training</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!---------- Better Moments End ---------->
+            <!--------- Topsia Website Designs Start --------->
+            <div class="col-xl-4 col-md-6 portfolio-item isotope-item filter-custom-theme">
+              <div class="portfolio-wrap">
+                <div class="portfolio-image">
+                  <img src="assets/img/portfolio/Topsia-Website-Designs.webp" class="img-fluid" alt="Topsia Website Designs website screenshot" loading="lazy" width="800" height="600" decoding="async">
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/Topsia-Website-Designs-large.webp" class="glightbox" data-gallery="portfolio-gallery" title="Topsia Website Designs" aria-label="Preview Topsia Website Designs"><i class="bi bi-zoom-in"></i></a>
+                    <a href="https://topsiawebsitedesigns.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Topsia Website Designs"><i class="bi bi-box-arrow-up-right"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <h3>Topsia Website Designs</h3>
+                  <p>Digital Agency &amp; Lead Generation</p>
+                  <div class="portfolio-tags" tabindex="0" aria-label="Project features">
+                    <span>Services</span>
+                    <span>Pricing Plans</span>
+                    <span>Leads</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!---------- Topsia Website Designs End ---------->
+            <!--------- Tunnix Start --------->
+            <div class="col-xl-4 col-md-6 portfolio-item isotope-item filter-custom-theme">
+              <div class="portfolio-wrap">
+                <div class="portfolio-image">
+                  <img src="assets/img/portfolio/Tunnix.webp" class="img-fluid" alt="Tunnix website screenshot" loading="lazy" width="800" height="600" decoding="async">
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/Tunnix-large.webp" class="glightbox" data-gallery="portfolio-gallery" title="Tunnix" aria-label="Preview Tunnix"><i class="bi bi-zoom-in"></i></a>
+                    <a href="https://tunnixvo.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Tunnix"><i class="bi bi-box-arrow-up-right"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <h3>Tunnix</h3>
+                  <p>Voice Artist Multimedia Portfolio</p>
+                  <div class="portfolio-tags" tabindex="0" aria-label="Project features">
+                    <span>Audio Demos</span>
+                    <span>Downloads</span>
+                    <span>Portfolio</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!---------- Tunnix End ---------->
+            <!--------- Shahnaz Enterprise Start --------->
+            <div class="col-xl-4 col-md-6 portfolio-item isotope-item filter-cms filter-custom-theme">
+              <div class="portfolio-wrap">
+                <div class="portfolio-image">
+                  <img src="assets/img/portfolio/Shahnaz-Enterprise.webp" class="img-fluid" alt="Shahnaz Enterprise website screenshot" loading="lazy" width="800" height="600" decoding="async">
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/Shahnaz-Enterprise-large.webp" class="glightbox" data-gallery="portfolio-gallery" title="Shahnaz Enterprise" aria-label="Preview Shahnaz Enterprise"><i class="bi bi-zoom-in"></i></a>
+                    <a href="https://shahnazenterprise.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Shahnaz Enterprise"><i class="bi bi-box-arrow-up-right"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <h3>Shahnaz Enterprise</h3>
+                  <p>Leather Goods Product Catalogue</p>
+                  <div class="portfolio-tags" tabindex="0" aria-label="Project features">
+                    <span>Collections</span>
+                    <span>B2B Catalogue</span>
+                    <span>Quotes</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!---------- Shahnaz Enterprise End ---------->
+            <!--------- Wingnut Publishing Start --------->
+            <div class="col-xl-4 col-md-6 portfolio-item isotope-item filter-ecommerce">
+              <div class="portfolio-wrap">
+                <div class="portfolio-image">
+                  <img src="assets/img/portfolio/Wingnut.webp" class="img-fluid" alt="Wingnut Publishing website screenshot" loading="lazy" width="800" height="600" decoding="async">
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/Wingnut-large.webp" class="glightbox" data-gallery="portfolio-gallery" title="Wingnut Publishing" aria-label="Preview Wingnut Publishing"><i class="bi bi-zoom-in"></i></a>
+                    <a href="https://wingnutpublishing.net/" target="_blank" rel="noopener noreferrer" aria-label="Visit Wingnut Publishing"><i class="bi bi-box-arrow-up-right"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <h3>Wingnut Publishing</h3>
+                  <p>Bookstore &amp; Publishing Website</p>
+                  <div class="portfolio-tags" tabindex="0" aria-label="Project features">
+                    <span>Book Catalogue</span>
+                    <span>eBooks</span>
+                    <span>Cart</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!---------- Wingnut Publishing End ---------->
+            <!--------- School Print Resources Start --------->
+            <div class="col-xl-4 col-md-6 portfolio-item isotope-item filter-cms filter-custom-theme">
+              <div class="portfolio-wrap">
+                <div class="portfolio-image">
+                  <img src="assets/img/portfolio/School-Print-Resources.webp" class="img-fluid" alt="School Print Resources website screenshot" loading="lazy" width="800" height="600" decoding="async">
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/School-Print-Resources-large.webp" class="glightbox" data-gallery="portfolio-gallery" title="School Print Resources" aria-label="Preview School Print Resources"><i class="bi bi-zoom-in"></i></a>
+                    <a href="https://schoolprintresources.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit School Print Resources"><i class="bi bi-box-arrow-up-right"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <h3>School Print Resources</h3>
+                  <p>School Resources &amp; Registration</p>
+                  <div class="portfolio-tags" tabindex="0" aria-label="Project features">
+                    <span>School Accounts</span>
+                    <span>Resources</span>
+                    <span>File Uploads</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!---------- School Print Resources End ---------->
+            <!--------- Sahaj Start --------->
+            <div class="col-xl-4 col-md-6 portfolio-item isotope-item filter-frontend">
+              <div class="portfolio-wrap">
+                <div class="portfolio-image">
+                  <img src="assets/img/portfolio/Sahaj.webp" class="img-fluid" alt="Sahaj website screenshot" loading="lazy" width="800" height="600" decoding="async">
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/Sahaj-large.webp" class="glightbox" data-gallery="portfolio-gallery" title="Sahaj" aria-label="Preview Sahaj"><i class="bi bi-zoom-in"></i></a>
+                    <a href="https://retail.sahaj.co.in/" target="_blank" rel="noopener noreferrer" aria-label="Visit Sahaj"><i class="bi bi-box-arrow-up-right"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <h3>Sahaj</h3>
+                  <p>Digital &amp; Financial Services Portal</p>
+                  <div class="portfolio-tags" tabindex="0" aria-label="Project features">
+                    <span>Retailer Accounts</span>
+                    <span>Digital Services</span>
+                    <span>Registration</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!---------- Sahaj End ---------->
+            <!--------- Noble Mission School Start --------->
+            <div class="col-xl-4 col-md-6 portfolio-item isotope-item filter-custom-theme">
+              <div class="portfolio-wrap">
+                <div class="portfolio-image">
+                  <img src="assets/img/portfolio/Noble-Mission-School.webp" class="img-fluid" alt="Noble Mission School website screenshot" loading="lazy" width="800" height="600" decoding="async">
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/Noble-Mission-School-large.webp" class="glightbox" data-gallery="portfolio-gallery" title="Noble Mission School" aria-label="Preview Noble Mission School"><i class="bi bi-zoom-in"></i></a>
+                    <a href="https://thenoblemissionschool.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Noble Mission School"><i class="bi bi-box-arrow-up-right"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <h3>Noble Mission School</h3>
+                  <p>Educational Institution Website</p>
+                  <div class="portfolio-tags" tabindex="0" aria-label="Project features">
+                    <span>School Site</span>
+                    <span>Custom Theme</span>
+                    <span>Responsive</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!---------- Noble Mission School End ---------->
+            <!--------- Priority Solar Start --------->
+            <div class="col-xl-4 col-md-6 portfolio-item isotope-item filter-page-builder">
+              <div class="portfolio-wrap">
+                <div class="portfolio-image">
+                  <img src="assets/img/portfolio/Priority-Solar.webp" class="img-fluid" alt="Priority Solar website screenshot" loading="lazy" width="800" height="600" decoding="async">
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/Priority-Solar-large.webp" class="glightbox" data-gallery="portfolio-gallery" title="Priority Solar" aria-label="Preview Priority Solar"><i class="bi bi-zoom-in"></i></a>
+                    <a href="https://prioritysolar.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Priority Solar"><i class="bi bi-box-arrow-up-right"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <h3>Priority Solar</h3>
+                  <p>Solar Services &amp; Lead Generation</p>
+                  <div class="portfolio-tags" tabindex="0" aria-label="Project features">
+                    <span>Services</span>
+                    <span>Quotes</span>
+                    <span>Reviews</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!---------- Priority Solar End ---------->
+            <!--------- Ultimate Auto Care Start --------->
+            <div class="col-xl-4 col-md-6 portfolio-item isotope-item filter-cms filter-custom-theme">
+              <div class="portfolio-wrap">
+                <div class="portfolio-image">
+                  <img src="assets/img/portfolio/Ultimate-Auto-Care.webp" class="img-fluid" alt="Ultimate Auto Care website screenshot" loading="lazy" width="800" height="600" decoding="async">
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/Ultimate-Auto-Care-large.webp" class="glightbox" data-gallery="portfolio-gallery" title="Ultimate Auto Care" aria-label="Preview Ultimate Auto Care"><i class="bi bi-zoom-in"></i></a>
+                    <a href="https://theultimateautocare.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Ultimate Auto Care"><i class="bi bi-box-arrow-up-right"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <h3>Ultimate Auto Care</h3>
+                  <p>Automotive Services &amp; Booking</p>
+                  <div class="portfolio-tags" tabindex="0" aria-label="Project features">
+                    <span>Service Booking</span>
+                    <span>Vehicle Listings</span>
+                    <span>Enquiries</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!---------- Ultimate Auto Care End ---------->
+            <!--------- BRNL Start --------->
+            <div class="col-xl-4 col-md-6 portfolio-item isotope-item filter-page-builder">
+              <div class="portfolio-wrap">
+                <div class="portfolio-image">
+                  <img src="assets/img/portfolio/Brnl.webp" class="img-fluid" alt="BRNL website screenshot" loading="lazy" width="800" height="600" decoding="async">
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/Brnl-large.webp" class="glightbox" data-gallery="portfolio-gallery" title="BRNL" aria-label="Preview BRNL"><i class="bi bi-zoom-in"></i></a>
+                    <a href="https://brnl.in/" target="_blank" rel="noopener noreferrer" aria-label="Visit BRNL"><i class="bi bi-box-arrow-up-right"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <h3>BRNL</h3>
+                  <p>Corporate &amp; Investor Relations Website</p>
+                  <div class="portfolio-tags" tabindex="0" aria-label="Project features">
+                    <span>Investor Relations</span>
+                    <span>Reports</span>
+                    <span>Projects</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!---------- BRNL End ---------->
+            <!--------- Exam Plus Mock Start --------->
+            <div class="col-xl-4 col-md-6 portfolio-item isotope-item filter-page-builder filter-ecommerce">
+              <div class="portfolio-wrap">
+                <div class="portfolio-image">
+                  <img src="assets/img/portfolio/Exam-Plus-Mock.webp" class="img-fluid" alt="Exam Plus Mock website screenshot" loading="lazy" width="800" height="600" decoding="async">
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/Exam-Plus-Mock-large.webp" class="glightbox" data-gallery="portfolio-gallery" title="Exam Plus Mock" aria-label="Preview Exam Plus Mock"><i class="bi bi-zoom-in"></i></a>
+                    <a href="https://examplusmock.co.uk/" target="_blank" rel="noopener noreferrer" aria-label="Visit Exam Plus Mock"><i class="bi bi-box-arrow-up-right"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <h3>Exam Plus Mock</h3>
+                  <p>Online Exam Preparation &amp; Sales</p>
+                  <div class="portfolio-tags" tabindex="0" aria-label="Project features">
+                    <span>Mock Tests</span>
+                    <span>Accounts</span>
+                    <span>Exam Packages</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!---------- Exam Plus Mock End ---------->
+            <!--------- Akhand Jyoti Start --------->
+            <div class="col-xl-4 col-md-6 portfolio-item isotope-item filter-frontend">
+              <div class="portfolio-wrap">
+                <div class="portfolio-image">
+                  <img src="assets/img/portfolio/Akhand-Jyoti.webp" class="img-fluid" alt="Akhand Jyoti website screenshot" loading="lazy" width="800" height="600" decoding="async">
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/Akhand-Jyoti-large.webp" class="glightbox" data-gallery="portfolio-gallery" title="Akhand Jyoti" aria-label="Preview Akhand Jyoti"><i class="bi bi-zoom-in"></i></a>
+                    <a href="https://www.akhandjyoti.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Akhand Jyoti"><i class="bi bi-box-arrow-up-right"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <h3>Akhand Jyoti</h3>
+                  <p>Healthcare &amp; Appointment Booking</p>
+                  <div class="portfolio-tags" tabindex="0" aria-label="Project features">
+                    <span>Registration</span>
+                    <span>Appointments</span>
+                    <span>Multilingual</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!---------- Akhand Jyoti End ---------->
+            <!--------- Ampowr Start --------->
+            <div class="col-xl-4 col-md-6 portfolio-item isotope-item filter-cms">
+              <div class="portfolio-wrap">
+                <div class="portfolio-image">
+                  <img src="assets/img/portfolio/Ampowr.webp" class="img-fluid" alt="Ampowr website screenshot" loading="lazy" width="800" height="600" decoding="async">
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/Ampowr-large.webp" class="glightbox" data-gallery="portfolio-gallery" title="Ampowr" aria-label="Preview Ampowr"><i class="bi bi-zoom-in"></i></a>
+                    <a href="https://ampowr.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Ampowr"><i class="bi bi-box-arrow-up-right"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <h3>Ampowr</h3>
+                  <p>Industrial Energy Product Catalogue</p>
+                  <div class="portfolio-tags" tabindex="0" aria-label="Project features">
+                    <span>Product Range</span>
+                    <span>Datasheets</span>
+                    <span>Multilingual</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!---------- Ampowr End ---------->
           </div>
-
+          <div class="portfolio-load-more text-center mt-4">
+            <p class="portfolio-count" aria-live="polite"></p>
+            <button type="button" class="load-more-btn" hidden>Load More Projects <i class="bi bi-arrow-down"></i></button>
+          </div>
         </div>
-
       </div>
+    </section>
+    <!---------- Portfolio Section End ---------->
 
-    </section><!-- /Portfolio Section -->
-
-    <!-- Services Section -->
+    <!--------- Services Section Start --------->
     <section id="services" class="services section">
-
-      <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>Services</h2>
-        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
-      </div><!-- End Section Title -->
-
+        <p>Delivering reliable web development solutions tailored to business requirements.<br>From custom development to deployment, I help businesses build and maintain effective digital platforms.</p>
+      </div>
       <div class="container" data-aos="fade-up" data-aos-delay="100">
-
         <div class="service-header">
           <div class="row align-items-center">
             <div class="col-lg-8 col-md-12">
               <div class="service-intro">
                 <h2 class="service-heading">
-                  <div>Innovative business</div>
-                  <div><span>performance solutions</span></div>
+                  Reliable Web Solutions
+                  <span>For Business Growth</span>
                 </h2>
               </div>
             </div>
             <div class="col-lg-4 col-md-12">
               <div class="service-summary">
-                <p>
-                  We integrate forward-thinking strategies, creative approaches, and state-of-the-art technologies to deliver exceptional customer experiences that drive growth and engage target markets.
-                </p>
-                <a href="services.html" class="service-btn">
-                  View All Services
-                  <i class="bi bi-arrow-right"></i>
-                </a>
+                <p>Combining technical expertise and practical development experience to build scalable websites, simplify business operations and deliver seamless user experiences.</p>
+                <a href="#contact" class="service-btn">Let's Discuss <i class="bi bi-person-lines-fill"></i></a>
               </div>
             </div>
           </div>
         </div>
-
         <div class="row justify-content-center">
+          <!--------- WordPress Development Start --------->
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
             <div class="service-card position-relative z-1">
               <div class="service-icon">
-                <i class="bi bi-palette"></i>
+                <i class="bi bi-wordpress"></i>
               </div>
-              <a href="service-details.html" class="card-action d-flex align-items-center justify-content-center rounded-circle">
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-              <h3>
-                <a href="service-details.html">
-                  Creative <span>branding</span>
-                </a>
-              </h3>
-              <p>
-                Nulla facilisi. Maecenas eget magna neque. Suspendisse potenti. Curabitur eleifend nisi non magna vulputate, vel condimentum libero tempus. Proin consectetur feugiat diam.
-              </p>
+              <h3>Custom WordPress <span>Development</span></h3>
+              <p>Developing custom WordPress themes, dynamic websites and tailored functionalities using PHP, MySQL and ACF, ensuring flexibility and easy content management.</p>
             </div>
           </div>
+          <!---------- WordPress Development End ---------->
+          <!--------- WooCommerce Development Start --------->
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
             <div class="service-card position-relative z-1">
               <div class="service-icon">
-                <i class="bi bi-gem"></i>
+                <i class="bi bi-cart-check"></i>
               </div>
-              <a href="service-details.html" class="card-action d-flex align-items-center justify-content-center rounded-circle">
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-              <h3>
-                <a href="service-details.html">
-                  Design <span>systems</span>
-                </a>
-              </h3>
-              <p>
-                Praesent euismod varius tellus, vel bibendum nunc interdum at. Donec vehicula diam vel metus venenatis convallis. Aliquam erat volutpat. Etiam viverra magna sit amet.
-              </p>
+              <h3>WooCommerce <span>Development</span></h3>
+              <p>Building and customizing eCommerce stores with product management, shopping carts, checkout functionality and business-specific shopping experiences.</p>
             </div>
           </div>
+          <!---------- WooCommerce Development End ---------->
+          <!--------- CMS & Membership Start --------->
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
             <div class="service-card position-relative z-1">
               <div class="service-icon">
-                <i class="bi bi-megaphone"></i>
+                <i class="bi bi-diagram-3"></i>
               </div>
-              <a href="service-details.html" class="card-action d-flex align-items-center justify-content-center rounded-circle">
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-              <h3>
-                <a href="service-details.html">
-                  Marketing <span>strategies</span>
-                </a>
-              </h3>
-              <p>
-                Vivamus tempor velit id magna dictum, sed fermentum nisi faucibus. Integer nec pretium sapien. Fusce tincidunt ligula et purus consequat, ac pellentesque nulla eleifend.
-              </p>
+              <h3>CMS, LMS &amp; <span>Membership</span></h3>
+              <p>Creating dynamic content management systems, learning platforms and membership websites with user accounts, subscriptions and automated workflows.</p>
             </div>
           </div>
+          <!---------- CMS & Membership End ---------->
+          <!--------- Frontend Development Start --------->
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
             <div class="service-card position-relative z-1">
               <div class="service-icon">
                 <i class="bi bi-code-slash"></i>
               </div>
-              <a href="service-details.html" class="card-action d-flex align-items-center justify-content-center rounded-circle">
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-              <h3>
-                <a href="service-details.html">
-                  Digital <span>platforms</span>
-                </a>
-              </h3>
-              <p>
-                Cras fermentum odio eu feugiat malesuada. Vestibulum ante ipsum primis in faucibus orci luctus et accumsan cursus. Morbi placerat nulla vel nunc viverra accumsan.
-              </p>
+              <h3>Frontend <span>Development</span></h3>
+              <p>Converting designs into responsive and interactive web interfaces using HTML5, CSS3, Bootstrap, JavaScript and jQuery with cross-browser compatibility.</p>
             </div>
           </div>
+          <!---------- Frontend Development End ---------->
+          <!--------- Deployment & Migration Start --------->
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
             <div class="service-card position-relative z-1">
               <div class="service-icon">
-                <i class="bi bi-graph-up"></i>
+                <i class="bi bi-cloud-arrow-up"></i>
               </div>
-              <a href="service-details.html" class="card-action d-flex align-items-center justify-content-center rounded-circle">
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-              <h3>
-                <a href="service-details.html">
-                  Growth <span>acceleration</span>
-                </a>
-              </h3>
-              <p>
-                Aenean vel augue vel nisi bibendum posuere. Phasellus in lacus quis urna sodales dignissim. Duis aliquam libero eget risus facilisis. Quisque eget libero vel nisl fringilla.
-              </p>
+              <h3>Deployment &amp; <span>Migration</span></h3>
+              <p>Managing website launches, server migrations, hosting environments, domain configurations and DNS management for smooth production transitions.</p>
             </div>
           </div>
+          <!---------- Deployment & Migration End ---------->
+          <!--------- Optimization & Maintenance Start --------->
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
             <div class="service-card position-relative z-1">
               <div class="service-icon">
-                <i class="bi bi-camera-video"></i>
+                <i class="bi bi-speedometer2"></i>
               </div>
-              <a href="service-details.html" class="card-action d-flex align-items-center justify-content-center rounded-circle">
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-              <h3>
-                <a href="service-details.html">
-                  Media <span>solutions</span>
-                </a>
-              </h3>
-              <p>
-                Etiam efficitur lacus in diam finibus, nec ultrices est sagittis. Maecenas elementum magna sed risus faucibus, nec commodo purus facilisis. Vestibulum accumsan magna.
-              </p>
+              <h3>Optimization &amp; <span>Maintenance</span></h3>
+              <p>Improving website performance, implementing technical SEO fundamentals, resolving functionality issues and maintaining reliable website operations.</p>
             </div>
           </div>
+          <!---------- Optimization & Maintenance End ---------->
         </div>
-
       </div>
+    </section>
+    <!---------- Services Section End ---------->
 
-    </section><!-- /Services Section -->
-
-    <!-- Testimonials Section -->
+    <!--------- Testimonials Section Start --------->
     <section id="testimonials" class="testimonials section light-background">
-
-      <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>Testimonials</h2>
-        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
-      </div><!-- End Section Title -->
-
+        <p>Professional recommendations from employers, colleagues and industry professionals I have worked with.<br>Their feedback reflects my commitment to quality development, teamwork and reliable project delivery.</p>
+      </div>
       <div class="container">
-
         <div class="testimonial-masonry">
-
           <div class="testimonial-item" data-aos="fade-up">
             <div class="testimonial-content">
               <div class="quote-pattern">
                 <i class="bi bi-quote"></i>
               </div>
-              <p>Implementing innovative strategies has revolutionized our approach to market challenges and competitive positioning.</p>
+              <p>Kushal Mukherjee is a dedicated and reliable Web Developer with strong technical expertise and excellent communication skills. He consistently understands international client requirements and approaches projects with professionalism and attention to detail. His cooperative nature and commitment to quality make him a highly recommended professional.</p>
               <div class="client-info">
                 <div class="client-image">
-                  <img src="assets/img/person/person-f-7.webp" alt="Client">
+                  <img src="assets/img/testimonials/sumana-mukherjee.webp" alt="Sumana Mukherjee" loading="lazy" width="160" height="160" decoding="async">
                 </div>
                 <div class="client-details">
-                  <h3>Rachel Bennett</h3>
-                  <span class="position">Strategy Director</span>
+                  <h3>Sumana Mukherjee</h3>
+                  <span class="position">HR & Marketing Professional</span>
                 </div>
               </div>
             </div>
           </div>
-
           <div class="testimonial-item highlight" data-aos="fade-up" data-aos-delay="100">
             <div class="testimonial-content">
               <div class="quote-pattern">
                 <i class="bi bi-quote"></i>
               </div>
-              <p>Exceptional service delivery and innovative solutions have transformed our business operations, leading to remarkable growth and enhanced customer satisfaction across all touchpoints.</p>
+              <p>Kushal is a skilled and dependable Web Developer with strong expertise in WordPress development. His ability to understand business requirements, solve technical challenges and deliver quality solutions makes him a valuable member of our team. I highly recommend him.</p>
               <div class="client-info">
                 <div class="client-image">
-                  <img src="assets/img/person/person-m-7.webp" alt="Client">
+                  <img src="assets/img/testimonials/samir-ahmed.webp" alt="Samir Ahmed" loading="lazy" width="160" height="160" decoding="async">
                 </div>
                 <div class="client-details">
-                  <h3>Daniel Morgan</h3>
-                  <span class="position">Chief Innovation Officer</span>
+                  <h3>Samir Ahmed</h3>
+                  <span class="position">Founder &amp; Director</span>
                 </div>
               </div>
             </div>
           </div>
-
           <div class="testimonial-item" data-aos="fade-up" data-aos-delay="200">
             <div class="testimonial-content">
               <div class="quote-pattern">
                 <i class="bi bi-quote"></i>
               </div>
-              <p>Strategic partnership has enabled seamless digital transformation and operational excellence.</p>
+              <p>Kushal is a cooperative and dedicated Web Developer who consistently demonstrates commitment to his responsibilities. His supportive attitude and technical knowledge helped strengthen our junior development team and contributed to the company's growth. I highly recommend him for his professionalism and teamwork.</p>
               <div class="client-info">
                 <div class="client-image">
-                  <img src="assets/img/person/person-f-8.webp" alt="Client">
+                  <img src="assets/img/testimonials/aritra-das.webp" alt="Aritra Das" loading="lazy" width="160" height="160" decoding="async">
                 </div>
                 <div class="client-details">
-                  <h3>Emma Thompson</h3>
-                  <span class="position">Digital Lead</span>
+                  <h3>Aritra Das</h3>
+                  <span class="position">Project Manager &amp; Graphic Designer</span>
                 </div>
               </div>
             </div>
           </div>
-
+          <div class="testimonial-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="testimonial-content">
+              <div class="quote-pattern">
+                <i class="bi bi-quote"></i>
+              </div>
+              <p>Kushal is a very helpful colleague for me. He always help me. If you work with him then you will understand how efficient he is. In our office he always discuss about how to be more attractive a website. - Recommended.</p>
+              <div class="client-info">
+                <div class="client-image">
+                  <img src="assets/img/testimonials/abhijit-palit.webp" alt="Abhijit Palit" loading="lazy" width="160" height="160" decoding="async">
+                </div>
+                <div class="client-details">
+                  <h3>Abhijit Palit</h3>
+                  <span class="position">Full Stack Developer</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-item highlight" data-aos="fade-up" data-aos-delay="200">
+            <div class="testimonial-content">
+              <div class="quote-pattern">
+                <i class="bi bi-quote"></i>
+              </div>
+              <p>He is my best employee ever. Seriously i would say that he never be give up as a programmer. So that kushal carry on &amp; achieve your golden dreams. It's highly recommended from my side.</p>
+              <div class="client-info">
+                <div class="client-image">
+                  <img src="assets/img/testimonials/manash-chakraborty.webp" alt="Manash Chakraborty" loading="lazy" width="160" height="160" decoding="async">
+                </div>
+                <div class="client-details">
+                  <h3>Manash Chakraborty</h3>
+                  <span class="position">Founder &amp; Owner</span>
+                </div>
+              </div>
+            </div>
+          </div>
           <div class="testimonial-item" data-aos="fade-up" data-aos-delay="300">
             <div class="testimonial-content">
               <div class="quote-pattern">
                 <i class="bi bi-quote"></i>
               </div>
-              <p>Professional expertise and dedication have significantly improved our project delivery timelines and quality metrics.</p>
+              <p>I partnered with Kushal to design my website. I was found his incredibly helpful and patient as we really didn't know what we wanted. I would definitely recommend Kushal Mukherjee - you won't be disappointed.</p>
               <div class="client-info">
                 <div class="client-image">
-                  <img src="assets/img/person/person-m-8.webp" alt="Client">
+                  <img src="assets/img/testimonials/abhay-mondal.webp" alt="Abhay Mondal" loading="lazy" width="160" height="160" decoding="async">
                 </div>
                 <div class="client-details">
-                  <h3>Christopher Lee</h3>
-                  <span class="position">Technical Director</span>
+                  <h3>Abhay Mondal</h3>
+                  <span class="position">Frontend Developer</span>
                 </div>
               </div>
             </div>
           </div>
-
-          <div class="testimonial-item highlight" data-aos="fade-up" data-aos-delay="400">
-            <div class="testimonial-content">
-              <div class="quote-pattern">
-                <i class="bi bi-quote"></i>
-              </div>
-              <p>Collaborative approach and industry expertise have revolutionized our product development cycle, resulting in faster time-to-market and increased customer engagement levels.</p>
-              <div class="client-info">
-                <div class="client-image">
-                  <img src="assets/img/person/person-f-9.webp" alt="Client">
-                </div>
-                <div class="client-details">
-                  <h3>Olivia Carter</h3>
-                  <span class="position">Product Manager</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="testimonial-item" data-aos="fade-up" data-aos-delay="500">
-            <div class="testimonial-content">
-              <div class="quote-pattern">
-                <i class="bi bi-quote"></i>
-              </div>
-              <p>Innovative approach to user experience design has significantly enhanced our platform's engagement metrics and customer retention rates.</p>
-              <div class="client-info">
-                <div class="client-image">
-                  <img src="assets/img/person/person-m-13.webp" alt="Client">
-                </div>
-                <div class="client-details">
-                  <h3>Nathan Brooks</h3>
-                  <span class="position">UX Director</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
         </div>
-
       </div>
+    </section>
+    <!---------- Testimonials Section End ---------->
 
-    </section><!-- /Testimonials Section -->
-
-    <!-- Contact Section -->
+    <!--------- Contact Section Start --------->
     <section id="contact" class="contact section">
-
-      <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>Contact</h2>
-        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
-      </div><!-- End Section Title -->
-
-      <div class="container">
-
+        <p>Have a project in mind or a suitable career opportunity? Let's connect.<br>I'm open to professional opportunities, collaborations and web development projects.</p>
+      </div>
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
         <div class="row g-4 g-lg-5">
           <div class="col-lg-5">
-            <div class="info-box">
+            <div class="info-box" data-aos="fade-up" data-aos-delay="200">
               <h3>Contact Info</h3>
-              <p>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Vestibulum ante ipsum primis.</p>
-
+              <p>Feel free to connect with me regarding career opportunities, project requirements or professional collaborations.</p>
               <div class="info-item">
                 <div class="icon-box">
                   <i class="bi bi-geo-alt"></i>
                 </div>
                 <div class="content">
-                  <h4>Our Location</h4>
-                  <p>A108 Adam Street</p>
-                  <p>New York, NY 535022</p>
+                  <h4>My Location</h4>
+                  <p>West Bengal, India</p>
                 </div>
               </div>
-
               <div class="info-item">
                 <div class="icon-box">
                   <i class="bi bi-telephone"></i>
                 </div>
                 <div class="content">
                   <h4>Phone Number</h4>
-                  <p>+1 5589 55488 55</p>
-                  <p>+1 6678 254445 41</p>
+                  <p><a href="tel:+917407032908">+91 74070 32908</a></p>
                 </div>
               </div>
-
               <div class="info-item">
                 <div class="icon-box">
                   <i class="bi bi-envelope"></i>
                 </div>
                 <div class="content">
                   <h4>Email Address</h4>
-                  <p>info@example.com</p>
-                  <p>contact@example.com</p>
+                  <p><a href="mailto:www.kushalmukherjee@gmail.com">www.kushalmukherjee@gmail.com</a></p>
+                </div>
+              </div>
+              <div class="info-item">
+                <div class="icon-box">
+                  <i class="bi bi-linkedin"></i>
+                </div>
+                <div class="content">
+                  <h4>LinkedIn</h4>
+                  <p><a href="https://www.linkedin.com/in/kushal-mukherjee-dev/" target="_blank" rel="noopener noreferrer">Connect Professionally <i class="bi bi-box-arrow-up-right ms-1"></i></a></p>
                 </div>
               </div>
             </div>
           </div>
-
           <div class="col-lg-7">
-            <div class="contact-form">
+            <div class="contact-form" data-aos="fade-up" data-aos-delay="300">
               <h3>Get In Touch</h3>
-              <p>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Vestibulum ante ipsum primis.</p>
-
-              <form action="#" method="post" class="php-email-form">
+              <p>Send me a message and I'll get back to you as soon as possible.</p>
+              <form action="https://formspree.io/f/mpprdwyv" method="POST" id="contact-form">
                 <div class="row gy-4">
-
                   <div class="col-md-6">
-                    <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                    <input type="text" name="name" class="form-control" placeholder="Your Name *" aria-label="Your Name" autocomplete="name" required>
                   </div>
-
-                  <div class="col-md-6 ">
-                    <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                  <div class="col-md-6">
+                    <input type="email" name="email" class="form-control" placeholder="Your Email *" aria-label="Your Email" autocomplete="email" required>
                   </div>
-
-                  <div class="col-12">
-                    <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                  <div class="col-md-6">
+                    <input type="tel" name="phone" class="form-control" placeholder="Phone Number (Optional)" aria-label="Phone Number (Optional)" autocomplete="tel">
                   </div>
-
-                  <div class="col-12">
-                    <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+                  <div class="col-md-6">
+                    <input type="text" name="subject" class="form-control" placeholder="Subject *" aria-label="Subject" required>
                   </div>
-
+                  <div class="col-md-12">
+                    <textarea name="message" class="form-control" rows="6" placeholder="Your Message *" aria-label="Your Message" required></textarea>
+                  </div>
+                  <input type="text" name="_gotcha" class="contact-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
                   <div class="col-12 text-center">
-                    <div class="loading">Loading</div>
-                    <div class="error-message"></div>
-                    <div class="sent-message">Your message has been sent. Thank you!</div>
-
-                    <button type="submit" class="btn">Send Message</button>
+                    <div class="form-status" role="status" aria-live="polite" hidden></div>
+                    <button type="submit" class="btn btn-primary">Send Message <i class="bi bi-send ms-2"></i></button>
                   </div>
-
                 </div>
               </form>
-
             </div>
           </div>
-
         </div>
-
       </div>
-
-    </section><!-- /Contact Section -->
+    </section>
+    <!---------- Contact Section End ---------->
 
   </main>
+  
 
+  <!--------- Footer Section Start --------->
   <footer id="footer" class="footer position-relative">
-
     <div class="container">
-      <div class="copyright text-center ">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">iPortfolio</strong> <span>All Rights Reserved</span></p>
-      </div>
-      <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you've purchased the pro version. -->
-        <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
-        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> & <a href="https://foliopage.com">FolioPage</a>
+      <div class="footer-inner">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <img src="assets/img/favicon.png" alt="KM" width="50" height="50" loading="lazy" decoding="async">
+            </div>
+            <div class="footer-brand-info">
+              <p class="footer-name">Kushal Mukherjee</p>
+              <p class="footer-tagline">Building better digital experiences.</p>
+            </div>
+          </div>
+          <div class="footer-social">
+            <a href="https://www.linkedin.com/in/kushal-mukherjee-dev/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            <a href="https://github.com/mrkushal-web" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+            <a href="mailto:www.kushalmukherjee@gmail.com" aria-label="Email"><i class="bi bi-envelope" aria-hidden="true"></i></a>
+            <a href="https://wa.me/917407032908?text=Hi%20Kushal%2C%20I%20reviewed%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p class="footer-copyright">&copy; <span id="copyright-year"></span> Kushal Mukherjee</p>
+          <p class="footer-signature"><i class="bi bi-code-slash" aria-hidden="true"></i> Crafted with code &amp; passion.</p>
+        </div>
       </div>
     </div>
-
   </footer>
+  <!---------- Footer Section End ---------->
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
 
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-  <!-- Main JS File -->
-  <script src="assets/js/main.js"></script>
+  <!--------- Scroll Top Button Start --------->
+  <button type="button" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Scroll to top">
+    <svg class="scroll-progress" viewBox="0 0 100 100" aria-hidden="true">
+      <circle class="progress-track" cx="50" cy="50" r="46"></circle>
+      <circle class="progress-ring" cx="50" cy="50" r="46" pathLength="100"></circle>
+    </svg>
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+  <!---------- Scroll Top Button End ---------->
+  
 
 </body>
 
